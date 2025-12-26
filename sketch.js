@@ -1,3 +1,5 @@
+import * as math from 'math';
+
 function scaleCanvas(canvas, context, width, height) {
     // source: https://gist.github.com/callumlocke/cc258a193839691f60dd
 
